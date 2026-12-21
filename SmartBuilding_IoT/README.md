@@ -2,6 +2,10 @@
 
 Python console application for the Hexaware case study. It uses Microsoft SQL Server for relational records and MongoDB for the activity log.
 
+# Project Description
+
+The **IoT Smart Building Energy and Occupancy Monitor** is a Python-based console application designed to monitor building zones and IoT devices. It records power, temperature and occupancy readings, detects abnormal conditions using threshold rules, generates alerts and identifies offline devices. It also supports maintenance work-order management, technician assignment, energy consumption and cost calculation, and operational reports. SQL Server is used to store structured data, while MongoDB maintains activity logs.
+
 ## 1. Technology
 - Python 3.13 (Python 3.11+ should also run this code)
 - SQL Server + T-SQL through `pyodbc`
